@@ -887,7 +887,7 @@ public unsafe class Plugin : IDalamudPlugin {
                         return;
                     }
 
-                    livePose.ProcessCommand(splitArgs[1..]);
+                    livePose.ProcessCommand($"{command} {splitArgs[0]}", splitArgs[1..]);
                     break;
                 case "temp":
                     if (splitArgs.Count < 2) {
